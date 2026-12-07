@@ -20,7 +20,7 @@ docs = [
   'lxml==6.1.1',
   'matplotlib==3.11.2',
   'meshio==5.3.5',
-  'mypy-extensions==1.1.0',
+  'mypy-extensions==1.2.0',
   'mypy==2.4.1',
   'numpydoc==1.10.0',
   'osmnx==2.0.7',
