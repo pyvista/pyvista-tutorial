@@ -14,7 +14,7 @@ jobs:
         with:
           persist-credentials: false
       - name: misspell
-        uses: reviewdog/action-misspell@c846b6b0996029d2d39540c8ffebebbd957072db
+        uses: reviewdog/action-misspell@e7d3587f2dc1c4648266ac00a4ab7142273e8300
         with:
           github_token: ${{ secrets.github_token }}
           locale: "US"
