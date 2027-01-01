@@ -6,7 +6,7 @@ requires-python = '>=3.11'
 [project.optional-dependencies]
 all = ['docs']
 docs = [
-  'Sphinx==8.2.1',
+  'Sphinx==9.0.4',
   'atsphinx-mini18n==0.5.1',
   'cmocean==4.0.3',
   'colorcet==3.2.1',
