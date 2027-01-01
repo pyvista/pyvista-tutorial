@@ -23,7 +23,7 @@ docs = [
   'mypy-extensions==1.2.0',
   'mypy==2.4.1',
   'numpydoc==1.10.0',
-  'osmnx==2.0.7',
+  'osmnx==2.1.2',
   'pypandoc==1.17',
   'pytest-sphinx==0.7.1',
   'pyvista-xarray==0.1.8',
